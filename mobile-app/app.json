@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "BEAR PHONE",
+    "slug": "bear-phone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bearphone.emporium",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "نحتاج إلى موقعك لتوفير خدمة صيد الدب - VIP على موقعك",
+        "NSLocationAlwaysUsageDescription": "نحتاج إلى موقعك لتوفير خدمة صيد الدب - VIP على موقعك"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "package": "com.bearphone.emporium",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "نحتاج إلى موقعك لتوفير خدمة صيد الدب VIP"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "bear-phone-emporium"
+      }
+    }
+  }
+}
